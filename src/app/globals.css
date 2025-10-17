@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 26 67% 94%;
+    --foreground: 20 15% 10%;
+    --card: 26 67% 94%;
+    --card-foreground: 20 15% 10%;
+    --popover: 26 67% 94%;
+    --popover-foreground: 20 15% 10%;
+    --primary: 16 100% 63%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 25 60% 88%;
+    --secondary-foreground: 20 15% 10%;
+    --muted: 25 60% 88%;
+    --muted-foreground: 20 15% 40%;
+    --accent: 36 100% 62%;
+    --accent-foreground: 20 15% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 25 60% 80%;
+    --input: 25 60% 80%;
+    --ring: 16 100% 63%;
+    --radius: 0.5rem;
+  }
+  .dark {
+    --background: 222 47.4% 11.2%;
+    --foreground: 0 0% 98%;
+    --card: 222 47.4% 11.2%;
+    --card-foreground: 0 0% 98%;
+    --popover: 222 47.4% 11.2%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 16 100% 63%;
+    --primary-foreground: 20 15% 10%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 36 100% 62%;
+    --accent-foreground: 20 15% 10%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 16 100% 63%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .glowing-btn:hover {
+    @apply shadow-[0_0_15px_2px] shadow-primary/50;
+  }
+}
